@@ -1,2 +1,4 @@
 # MSP-Statmodel-Finalproject
-deprission type shit
+See the notebook, nothing to see here
+
+By Niels, Maxine and Barbara
